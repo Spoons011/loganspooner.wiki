@@ -1,4 +1,4 @@
-# Research
+# Presented Research
 
 ## Overview
 My research experience has been in areas of applied microstrip electronics with a focus in the area of radio and microwave technology. The work I have done has focused on the design of effective yet cost efficient alternatives to standard devices used in industry and commercial settings. I am familiar with the design, simulation, construction, and testing of microwave devices such as: Bandpass filters, radio frequency identification tags, patch antennas, and antenna arrays. I am also familiar with common microstrip resonator designs such as: hairpin, combline, stripline, and basic interference arrays. Recently, my research has expanded into the construction and testing of amateur radio telescopes and software defined radio technology as well.
@@ -27,3 +27,10 @@ In this project, we were funded by the 2023 Blazer Summer Research Institute (BS
 [Link to Poster](https://github.com/Spoons011/loganspooner/blob/Radio-Frequency-ID-Tag/GAS_PPT.pdf)
 
 [Link to Conference](https://digitalcommons.gaacademy.org/gjs/vol80/iss1/34/)
+
+# Class Research
+## Relative Dating of Lunar Surface: Comparative Analysis of Carter Density and Diameter Size}
+### Abstract 
+**When Lunar crater counts are plotted with respect to their size, they follow a power law distribution. In this paper, we will review sets of Lunar cratering data from two different studies and compare their distributions, as well as create a program that can analyze and model cratering data along with calculating the surface age of such data. Lines will be fitted to the log-scaled data sets of Leake and Fairweather and they will be compared to those of Neukem et al. A program will be created to convert data sets to the cumulative sum of their crater counts, fit them to the power function and determine the fitting parameters, plot them in log-scale, and finally determine the surface age using bisection. It is found that Fairweather's data is a near fit to the line produced by Neukem. The data collected by Leake will, however, show minor discrepancies in the slope with a large shift in the y-intercept. This shift will be shown to accompany a shift in the surface age of the data, correlating to previous models on the isochrons of cratering data. The positive correlations between the established theories on cratering and the models within this text shows the effectiveness of the approach taken in fitting the given data sets.**
+
+
