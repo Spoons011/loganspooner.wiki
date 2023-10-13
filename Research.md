@@ -16,3 +16,11 @@ My research experience has been in areas of applied microstrip electronics with 
 [Link to Poster](https://github.com/Spoons011/loganspooner/blob/Patch-Antenna-Array/GAS%20Poster%202.pdf)
 
 [Link to Conference](https://digitalcommons.gaacademy.org/gjs/vol81/iss1/102/)
+
+## Implementation of a Hairpin Model Based Passive Microwave Tag Using Microstrip Structure
+### Abstract
+**Microwave tag is a combination of circuitry utlizing microwave energy to provide a means of identification. A passive microwave tag does not require a battery or power source. We When a passive tag can be enabled for identification and tracking using microwave signal from a distance of several hundred feet. We have developed an elegant and lowcost hairpin model based microwave tag operating around 7 GHz. Our microwave tag can be implemented on a printed circuit board using a mcirostrip structure. This low cost microwave tag can be easily integrated with a plastic package for industrial, scientific and medical purposes due to its smaller size and reduced cost.**
+
+[Link to Poster](https://github.com/Spoons011/loganspooner/blob/Radio-Frequency-ID-Tag/GAS_PPT.pdf)
+
+[Link to Conference](https://digitalcommons.gaacademy.org/gjs/vol80/iss1/34/)
