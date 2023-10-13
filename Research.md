@@ -7,7 +7,7 @@ My research experience has been in areas of applied microstrip electronics with 
 ### Abstract
 **The 21 cm wavelength radiation emitted by the spin flip of neutral hydrogen clouds (H1) within the galaxy have allowed astronomers to detect and observe the unseen structure of the Milky Way. This is one of the most important frequency bands in science (at around 1420 MHz) and is a common topic for observation for large research groups with industry grade radio telescopes. In this project, we test two designs for an amateur radio telescope suing software defined radio (SDR) technology that can be used to observe the 1420 MHz frequency band to detect interstellar hydrogen regions. We design and implement a microstrip bandpass filter optimized at the target frequency for filtering out background noise. A low noise amplifier is used to increase the signal for more visible detection. An RTL-SDR is used to collect the data which will be analyzed by use of a fast Fourier transform plugin for a software defined radio application called SDR#. We test the effectiveness of a 1.75 GHz weather antenna vs an aluminum wrapped cardboard construction horn antenna utilizing a wave guide optimized for the target signal. We find that the horn antenna has a smaller beam angle and thus higher directional observation ability making it more efficient as a radio telescope.**
 
-###Contirbutors
+### Contirbutors
 W. Logan Spooner, Dr. Shantanu Chakraborty
 
 ### Links
@@ -18,7 +18,7 @@ W. Logan Spooner, Dr. Shantanu Chakraborty
 ### Abstract
 **One of the major Industrial, Scientific and Medical (ISM) frequency band covers from 5.725 GHz to 5.875 GHz. This 5.8 GHz provides additional bandwidth for ISM communication. However, being at higher frequency than it is more limited in terms of range than 2.4 GHz. This proposed antenna employs the beamformation technique to overcome this limitation. Using a series of microstrip patch arrays we can improve the directionality of the radiation beam pattern and achieve a higher directional gain.**
 
-###Contirbutors
+### Contirbutors
 W. Logan Spooner, Dr. Shantanu Chakraborty
 
 ### Links
@@ -30,7 +30,7 @@ W. Logan Spooner, Dr. Shantanu Chakraborty
 ### Abstract
 **Microwave tag is a combination of circuitry utlizing microwave energy to provide a means of identification. A passive microwave tag does not require a battery or power source. We When a passive tag can be enabled for identification and tracking using microwave signal from a distance of several hundred feet. We have developed an elegant and lowcost hairpin model based microwave tag operating around 7 GHz. Our microwave tag can be implemented on a printed circuit board using a mcirostrip structure. This low cost microwave tag can be easily integrated with a plastic package for industrial, scientific and medical purposes due to its smaller size and reduced cost.**
 
-###Contirbutors
+### Contirbutors
 W. Logan Spooner, Dr. Shantanu Chakraborty
 
 ### Links
