@@ -39,7 +39,7 @@ W. Logan Spooner, Dr. Shantanu Chakraborty
 [Link to Conference](https://digitalcommons.gaacademy.org/gjs/vol80/iss1/34/)
 
 # Class Research
-## Relative Dating of Lunar Surface: Comparative Analysis of Carter Density and Diameter Size}
+## Relative Dating of Lunar Surface: Comparative Analysis of Carter Density and Diameter Size
 ### Abstract 
 **When Lunar crater counts are plotted with respect to their size, they follow a power law distribution. In this paper, we will review sets of Lunar cratering data from two different studies and compare their distributions, as well as create a program that can analyze and model cratering data along with calculating the surface age of such data. Lines will be fitted to the log-scaled data sets of Leake and Fairweather and they will be compared to those of Neukem et al. A program will be created to convert data sets to the cumulative sum of their crater counts, fit them to the power function and determine the fitting parameters, plot them in log-scale, and finally determine the surface age using bisection. It is found that Fairweather's data is a near fit to the line produced by Neukem. The data collected by Leake will, however, show minor discrepancies in the slope with a large shift in the y-intercept. This shift will be shown to accompany a shift in the surface age of the data, correlating to previous models on the isochrons of cratering data. The positive correlations between the established theories on cratering and the models within this text shows the effectiveness of the approach taken in fitting the given data sets.**
 
@@ -48,3 +48,14 @@ W. Logan Spooner, Xavier Wellons
 
 ### Links
 [Link to Paper](https://github.com/Spoons011/loganspooner/blob/Lunar-Cratering/Project%201/Spooner_Wellons_PHYS3820_Project1.pdf)
+
+## Trajectories of a Streamlined Projectile on Earth, the Moon, Mars, and Venus
+
+### Abstract 
+**Projectile motion with air resistance can be studied on 4 different terrestrial bodies within our solar system, which we include Earth, Luna (Earth's Moon), Mars, and Venus in particular. Our equations of motion include Newtonian gravity and quadratic drag to model the forces acting on a streamlined projectile in motion on each body. A fourth order Runge-Kutta method is implemented to find the optimal launch angle to minimize kinetic energy on each of the terrestrial bodies considered, which are near 45$^{\circ}$ (Earth, Mars, \& Luna) and is around 18$^{\circ}$ (Venus). We use similar methods to solve the differential equations for the motion of the projectile and a Newton-Raphson searching method is used to optimize the launch velocity for the given conditions where the target range for the projectile on each body is 20 kilometers. Using the searching method and optimal launch angle, we find the required initial velocities for the probe to reach the target range on Earth, Luna, Mars, and Venus are about 463, 180, 273, and 28500 m/s, respectively. We discuss the density requirements for such a probe and use a model based off of the Apollo Lunar module with a density of around 2000 $kgm^{-3}$.**
+
+### Contributors
+W. Logan Spooner
+
+### Links 
+[Link to Paper](https://github.com/Spoons011/loganspooner/blob/Projectile-Modeling/Project%202/PHYS3820_Spooner_Proj2.pdf)
