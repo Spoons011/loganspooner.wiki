@@ -58,4 +58,5 @@ W. Logan Spooner, Xavier Wellons
 W. Logan Spooner
 
 ### Links 
+
 [Link to Paper](https://github.com/Spoons011/loganspooner/blob/Projectile-Modeling/Project%202/PHYS3820_Spooner_Proj2.pdf)
