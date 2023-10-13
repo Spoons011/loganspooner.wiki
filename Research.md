@@ -7,8 +7,10 @@ My research experience has been in areas of applied microstrip electronics with 
 ### Abstract
 **The 21 cm wavelength radiation emitted by the spin flip of neutral hydrogen clouds (H1) within the galaxy have allowed astronomers to detect and observe the unseen structure of the Milky Way. This is one of the most important frequency bands in science (at around 1420 MHz) and is a common topic for observation for large research groups with industry grade radio telescopes. In this project, we test two designs for an amateur radio telescope suing software defined radio (SDR) technology that can be used to observe the 1420 MHz frequency band to detect interstellar hydrogen regions. We design and implement a microstrip bandpass filter optimized at the target frequency for filtering out background noise. A low noise amplifier is used to increase the signal for more visible detection. An RTL-SDR is used to collect the data which will be analyzed by use of a fast Fourier transform plugin for a software defined radio application called SDR#. We test the effectiveness of a 1.75 GHz weather antenna vs an aluminum wrapped cardboard construction horn antenna utilizing a wave guide optimized for the target signal. We find that the horn antenna has a smaller beam angle and thus higher directional observation ability making it more efficient as a radio telescope.**
 
-### Overview
-In this project, we were funded by the 2023 Blazer Summer Research Institute (BSRI) to create and test different amateur radio telescope deisgns using common and easily accessible materials. 
+###Contirbutors
+W. Logan Spooner, Dr. Shantanu Chakraborty
+
+### Links
 
 [Link to Presentation](https://github.com/Spoons011/loganspooner/blob/BSRI/BSRI_Presentation.pdf)
 
@@ -16,6 +18,10 @@ In this project, we were funded by the 2023 Blazer Summer Research Institute (BS
 ### Abstract
 **One of the major Industrial, Scientific and Medical (ISM) frequency band covers from 5.725 GHz to 5.875 GHz. This 5.8 GHz provides additional bandwidth for ISM communication. However, being at higher frequency than it is more limited in terms of range than 2.4 GHz. This proposed antenna employs the beamformation technique to overcome this limitation. Using a series of microstrip patch arrays we can improve the directionality of the radiation beam pattern and achieve a higher directional gain.**
 
+###Contirbutors
+W. Logan Spooner, Dr. Shantanu Chakraborty
+
+### Links
 [Link to Poster](https://github.com/Spoons011/loganspooner/blob/Patch-Antenna-Array/GAS%20Poster%202.pdf)
 
 [Link to Conference](https://digitalcommons.gaacademy.org/gjs/vol81/iss1/102/)
@@ -24,6 +30,10 @@ In this project, we were funded by the 2023 Blazer Summer Research Institute (BS
 ### Abstract
 **Microwave tag is a combination of circuitry utlizing microwave energy to provide a means of identification. A passive microwave tag does not require a battery or power source. We When a passive tag can be enabled for identification and tracking using microwave signal from a distance of several hundred feet. We have developed an elegant and lowcost hairpin model based microwave tag operating around 7 GHz. Our microwave tag can be implemented on a printed circuit board using a mcirostrip structure. This low cost microwave tag can be easily integrated with a plastic package for industrial, scientific and medical purposes due to its smaller size and reduced cost.**
 
+###Contirbutors
+W. Logan Spooner, Dr. Shantanu Chakraborty
+
+### Links
 [Link to Poster](https://github.com/Spoons011/loganspooner/blob/Radio-Frequency-ID-Tag/GAS_PPT.pdf)
 
 [Link to Conference](https://digitalcommons.gaacademy.org/gjs/vol80/iss1/34/)
@@ -33,4 +43,8 @@ In this project, we were funded by the 2023 Blazer Summer Research Institute (BS
 ### Abstract 
 **When Lunar crater counts are plotted with respect to their size, they follow a power law distribution. In this paper, we will review sets of Lunar cratering data from two different studies and compare their distributions, as well as create a program that can analyze and model cratering data along with calculating the surface age of such data. Lines will be fitted to the log-scaled data sets of Leake and Fairweather and they will be compared to those of Neukem et al. A program will be created to convert data sets to the cumulative sum of their crater counts, fit them to the power function and determine the fitting parameters, plot them in log-scale, and finally determine the surface age using bisection. It is found that Fairweather's data is a near fit to the line produced by Neukem. The data collected by Leake will, however, show minor discrepancies in the slope with a large shift in the y-intercept. This shift will be shown to accompany a shift in the surface age of the data, correlating to previous models on the isochrons of cratering data. The positive correlations between the established theories on cratering and the models within this text shows the effectiveness of the approach taken in fitting the given data sets.**
 
+### Contributors
+W. Logan Spooner, Xavier Wellons
 
+### Links
+[Link to Paper](https://github.com/Spoons011/loganspooner/blob/Lunar-Cratering/Project%201/Spooner_Wellons_PHYS3820_Project1.pdf)
