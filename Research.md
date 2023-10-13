@@ -47,7 +47,7 @@ W. Logan Spooner, Dr. Shantanu Chakraborty
 W. Logan Spooner, Xavier Wellons
 
 ### Links
-[Link to Paper](https://github.com/Spoons011/loganspooner/blob/Lunar-Cratering/Project%201/Spooner_Wellons_PHYS3820_Project1.pdf)
+[Link to Paper](https://github.com/Spoons011/loganspooner/blob/Lunar-Cratering/Project%201/PHYS_3820_Project_1__no_code_.pdf)
 
 ## Trajectories of a Streamlined Projectile on Earth, the Moon, Mars, and Venus
 
@@ -59,4 +59,4 @@ W. Logan Spooner
 
 ### Links 
 
-[Link to Paper](https://github.com/Spoons011/loganspooner/blob/Projectile-Modeling/Project%202/PHYS3820_Spooner_Proj2.pdf)
+[Link to Paper](https://github.com/Spoons011/loganspooner/blob/Projectile-Modeling/Project%202/PHYS_3820_Project_2__no_code_.pdf)
