@@ -1,6 +1,6 @@
 # About me
-## A little intro
-I am a Physics and Astronomy major at Valdosta State University who is active in research in areas such as applied microstrip electronics and radio astronomy. I am currently applying to graduate schools in areas of high energy/particle physics, condensed matter physics, and astrophysics/cosmology. I am fascinated with the fundamental structure and guiding principles that govern our universe and have been interested in the Standard Model of particle physics since the discovery of the Higgs Boson. 
+## Intro
+My name is William Logan Spooner and I am a Physics and Astronomy major at Valdosta State University who is active in research in areas such as applied microstrip electronics and radio astronomy. I am currently applying to graduate schools in areas of high energy/particle physics, condensed matter physics, and astrophysics/cosmology. I am fascinated with the fundamental structure and guiding principles that govern our universe and have been interested in the Standard Model of particle physics since the discovery of the Higgs Boson. 
 
 ## My Interests
 ### Research
@@ -11,5 +11,5 @@ The areas of research I am most interested in are in the field of high energy ph
 These interests have pointed me in the direction of high energy physics and astrophysics. I hope to be able to contribute to the research being done in these areas to help discover some of the most fundamental aspects of our universe. In particular, it has been my dream to visit and do research at CERN in Geneva, Switzerland. My fascination with particle physics centered around the discovery of the Higgs Boson at CERN with the Large Hadron Collider. 
 
 ### Other Science
-On an academic research level, my interests are solely in the areas of physics. Outside of that though, I find great interest in reading on the origins of life as well as anthropology. Growing up in a religious household, I have found interest in learning the ways that human beliefs and cultures have evolved. I like looking at our belief systems through a natural perspective that considers how we function and survive and how it affects what we do and believe.
+On an academic research level, my interests are solely in the areas of physics. Outside of that though, I find great interest in reading on the origins of life as well as anthropology. Growing up in a religious household, I have found interest in learning the ways that human beliefs and cultures have evolved. I like looking at our belief systems through a natural perspective that considers how we function and survive and how it affects what we do and believe. 
 
