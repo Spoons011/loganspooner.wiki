@@ -3,6 +3,18 @@
 ## Overview
 My research experience has been in areas of applied microstrip electronics with a focus in the area of radio and microwave technology. The work I have done has focused on the design of effective yet cost efficient alternatives to standard devices used in industry and commercial settings. I am familiar with the design, simulation, construction, and testing of microwave devices such as: Bandpass filters, radio frequency identification tags, patch antennas, and antenna arrays. I am also familiar with common microstrip resonator designs such as: hairpin, combline, stripline, and basic interference arrays. Recently, my research has expanded into the construction and testing of amateur radio telescopes and software defined radio technology as well.
 
+## Design and Implementation of a 1420 MHz Microstrip Bandpass FIlter for use in Radio Astronomy
+### Abstract
+**The 1420 MHz radio frequency band is an important band in radio astronomy. This band contains the 21 cm wavelength radiation emitted from the spin flip of electrons in cold Hydrogen clouds in the Milky Way. The observation of this radiation has helped astronomers map the structure of the Milky Way. We have designed a low loss, low cost, microstrip structure band pass filter (BPF) for this frequency range to apply in Hydrogen line radio astronomy. Performance efficiency, bandwidth and material cost make it an excellent choice for the application of amateur software defined radio telescope. We have designed and simulated the device using Sonnet Lite EM simulator. The physical device is constructed using FR-4 dielectric based printed circuit board and conducting copper tape. The scattering parameter (S21) of the physical circuit is tested using a vector network analyzer to determine its efficiency which shows a low loss near the Hydrogen line spectrum with a peak in the power output at the target frequency.**
+
+###Contributors
+W. Logan Spooner
+Dr. Shantanu Chakraborty
+
+### Links
+
+[Link to Presentation](https://github.com/Spoons011/loganspooner/blob/Radio-Astr-BPF/SESAPS%20Presentation.pdf)
+[Link to Abstract](https://meetings.aps.org/Meeting/SES23/Session/C03)
 ## Design and Development of a Software Defined Radio Telescope
 ### Abstract
 **The 21 cm wavelength radiation emitted by the spin flip of neutral hydrogen clouds (H1) within the galaxy have allowed astronomers to detect and observe the unseen structure of the Milky Way. This is one of the most important frequency bands in science (at around 1420 MHz) and is a common topic for observation for large research groups with industry grade radio telescopes. In this project, we test two designs for an amateur radio telescope suing software defined radio (SDR) technology that can be used to observe the 1420 MHz frequency band to detect interstellar hydrogen regions. We design and implement a microstrip bandpass filter optimized at the target frequency for filtering out background noise. A low noise amplifier is used to increase the signal for more visible detection. An RTL-SDR is used to collect the data which will be analyzed by use of a fast Fourier transform plugin for a software defined radio application called SDR#. We test the effectiveness of a 1.75 GHz weather antenna vs an aluminum wrapped cardboard construction horn antenna utilizing a wave guide optimized for the target signal. We find that the horn antenna has a smaller beam angle and thus higher directional observation ability making it more efficient as a radio telescope.**
