@@ -1,3 +1,17 @@
+# Published Research
+
+## Ultrasound-dependent kinetics of bone mineralization
+### Abstract
+**Bone Mineral Density (BMD) is an important parameter in the development of orthopedic fracture-healing methods. A recent article (Inoue, S., et al. Bone. 2023, 177, 116916) investigated the use of higher intensity ultrasound to promote murine bone formation by measuring BMD levels. In this work, we present the numerical values of BMD, which show sigmoid kinetics and hyperbolic asymptotic increase with the application of higher intensity ultrasound. Our analysis may provide a foundation for the understanding and application of ultrasound to the human body.**
+
+### Contritbutors
+Julia R. Higdon
+William Logan Spooner
+Dr. Jonghoon Kang
+
+### Links
+
+[Link to Abstract](https://www.sciencedirect.com/science/article/abs/pii/S8756328223003320)
 # Presented Research
 
 ## Overview
@@ -7,7 +21,7 @@ My research experience has been in areas of applied microstrip electronics with 
 ### Abstract
 **The 1420 MHz radio frequency band is an important band in radio astronomy. This band contains the 21 cm wavelength radiation emitted from the spin flip of electrons in cold Hydrogen clouds in the Milky Way. The observation of this radiation has helped astronomers map the structure of the Milky Way. We have designed a low loss, low cost, microstrip structure band pass filter (BPF) for this frequency range to apply in Hydrogen line radio astronomy. Performance efficiency, bandwidth and material cost make it an excellent choice for the application of amateur software defined radio telescope. We have designed and simulated the device using Sonnet Lite EM simulator. The physical device is constructed using FR-4 dielectric based printed circuit board and conducting copper tape. The scattering parameter (S21) of the physical circuit is tested using a vector network analyzer to determine its efficiency which shows a low loss near the Hydrogen line spectrum with a peak in the power output at the target frequency.**
 
-###Contributors
+### Contributors
 W. Logan Spooner
 Dr. Shantanu Chakraborty
 
