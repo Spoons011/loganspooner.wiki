@@ -1,3 +1,7 @@
+
+## Overview
+My research experience has been in areas of applied microstrip electronics with a focus in the area of radio and microwave technology. The work I have done has focused on the design of effective yet cost efficient alternatives to standard devices used in industry and commercial settings. I am familiar with the design, simulation, construction, and testing of microwave devices such as: Bandpass filters, radio frequency identification tags, patch antennas, and antenna arrays. I am also familiar with common microstrip resonator designs such as: hairpin, combline, stripline, and basic interference arrays. Recently, my research has expanded into the construction and testing of amateur radio telescopes and software defined radio technology as well.
+
 # Published Research
 
 ## Ultrasound-dependent kinetics of bone mineralization
@@ -14,8 +18,6 @@ Dr. Jonghoon Kang
 [Link to Abstract](https://www.sciencedirect.com/science/article/abs/pii/S8756328223003320)
 # Presented Research
 
-## Overview
-My research experience has been in areas of applied microstrip electronics with a focus in the area of radio and microwave technology. The work I have done has focused on the design of effective yet cost efficient alternatives to standard devices used in industry and commercial settings. I am familiar with the design, simulation, construction, and testing of microwave devices such as: Bandpass filters, radio frequency identification tags, patch antennas, and antenna arrays. I am also familiar with common microstrip resonator designs such as: hairpin, combline, stripline, and basic interference arrays. Recently, my research has expanded into the construction and testing of amateur radio telescopes and software defined radio technology as well.
 
 ## Design and Implementation of a 1420 MHz Microstrip Bandpass FIlter for use in Radio Astronomy
 ### Abstract
